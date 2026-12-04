@@ -8,8 +8,8 @@ about it. Magic Pointer brings the Googlebook-style AI pointer to Windows.
 
 ## Getting started
 
-Install [Windhawk](https://windhawk.net/), open **Explore**, and search for
-**Magic Pointer**. Install the mod and adjust its settings to your liking.
+Install, open **Explore**, and search for
+**Shaker.IA**.
 
 1. Shake your mouse or press **Win+Shift+G**.
 2. Click a highlighted element, or drag to select an area.
