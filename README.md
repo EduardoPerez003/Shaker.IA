@@ -30,18 +30,16 @@ Press **Esc** or right-click to dismiss the pointer.
 - Open a Gemini browser draft with your selections attached.
 - Recognize and copy text with Windows OCR.
 - Translate selected text and search images with Google Lens.
-- Use your own `.cur` or `.ani` file as the pointer, with the same glow.
-- Customize appearance, activation, browser, and excluded apps.
-- Speaks 33 languages and follows your Windows display language.
+- Speaks 32 languages and follows your Windows display language.
 
 ## Gemini, ChatGPT and Claude
 
 Browser actions work without an API key. Magic Pointer prepares a new Gemini
 draft for you to review and send.
 
-Paste an API key in the mod's Windhawk settings to receive answers directly in
+Paste an API key in the app settings to receive answers directly in
 the card. You can ask follow-up questions. There is just one **API key**
-setting: the mod recognizes which service a key belongs to.
+setting: the app recognizes which service a key belongs to.
 
 - **Gemini**: a free key from [Google AI Studio](https://aistudio.google.com/apikey).
 - **ChatGPT**: a key from the [OpenAI platform](https://platform.openai.com/api-keys).
@@ -68,8 +66,8 @@ Portuguese (Brazil), Romanian, Russian, Spanish, Swedish, Tamil, Thai, Turkish,
 Ukrainian and Vietnamese. Any other language shows English.
 
 The translations were written with the help of AI, and not every one has been
-checked by a native speaker. To fix or improve a text, or to add a language,
-[open an issue](https://github.com/rono-zeroseven/magic-pointer/issues).
+checked by a native speaker.
+
 
 ## Privacy
 
@@ -77,15 +75,11 @@ Text recognition runs locally. Gemini and Google Lens actions send the selected
 content to Google's services. With an API key, asking, suggestions and
 Translate send it to the service that owns the key: Google, OpenAI or
 Anthropic. Enabling Smart suggestions with an API key sends each selection to
-that service automatically. See the
-[mod documentation](https://windhawk.net/mods/magic-pointer) for the full privacy
-and temporary-file details.
+that service automatically.
 
-## Report a problem
+## Suggest changes
 
-[Open an issue](https://github.com/rono-zeroseven/magic-pointer/issues) with your
-Windows version, Windhawk version, Magic Pointer version, and steps to reproduce
-the problem. Include screenshots when useful and remove private content.
+[Send your suggestion](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com) 
 
 ## License
 
