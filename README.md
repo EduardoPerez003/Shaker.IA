@@ -81,6 +81,6 @@ that service automatically.
 
 [Send your suggestion](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com) 
 
-## License
+## License and Credits
 
 [MIT](LICENSE) · [Rono](https://github.com/rono-zeroseven)
