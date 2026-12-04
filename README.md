@@ -83,4 +83,4 @@ that service automatically.
 
 ## License and Credits
 
-[MIT](LICENSE) · [Rono](https://github.com/rono-zeroseven)
+[MIT](LICENSE) · Credits: [Rono](https://github.com/rono-zeroseven)
