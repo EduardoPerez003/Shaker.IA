@@ -34,7 +34,7 @@ Press **Esc** or right-click to dismiss the pointer.
 
 ## Gemini, ChatGPT and Claude
 
-Browser actions work without an API key. Magic Pointer prepares a new Gemini
+Browser actions work without an API key. Shaker.IA prepares a new Gemini
 draft for you to review and send.
 
 Paste an API key in the app settings to receive answers directly in
