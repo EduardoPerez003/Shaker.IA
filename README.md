@@ -1,10 +1,10 @@
-# Magic Pointer
+# Shaker.IA
 
 Shake your mouse, select anything on screen, and ask Gemini, ChatGPT or Claude
-about it. Magic Pointer brings the Googlebook-style AI pointer to Windows.
+about it.
 
 
-![Magic Pointer in action](assets/magic-pointer/preview.gif)
+![Shaker.IA in action](assets/magic-pointer/preview.gif)
 
 ## Getting started
 
