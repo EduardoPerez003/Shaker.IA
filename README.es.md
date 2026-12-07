@@ -16,6 +16,7 @@
 
 ## Descarga
 
+<p align="center">
 <a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><img src="docs/download-button.svg" height="52" alt="Download Shaker.IA"></a>
 
 Descarga `ShakerIA.exe` de la última versión y ejecútalo. No hay nada que instalar.
