@@ -10,15 +10,15 @@
  
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-hero-dark.gif">
-    <img src="docs/guide/guide-hero.gif" width="600" alt="Shaking the mouse, selecting part of a web page and getting an answer from the AI">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/en/guide/guide-hero-dark.gif">
+    <img src="docs/en/guide/guide-hero.gif" width="600" alt="Shaking the mouse, selecting part of a web page and getting an answer from the AI">
   </picture>
 </p>
  
 ## Download
 
  <p align="center">
-<a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><img src="docs/download-button.svg" height="52" alt="Download Shaker.IA"></a>
+<a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><img src="docs/en/download-button.svg" height="52" alt="Download Shaker.IA"></a>
  
 Download `ShakerIA.exe` from the latest release and run it. There is nothing to install.
  
@@ -29,27 +29,27 @@ Download `ShakerIA.exe` from the latest release and run it. There is nothing to 
 **1. Shake the mouse.** Move the pointer quickly from side to side, or press **Win+Shift+G**. The pointer turns into a capture tool. Shaker.IA lives in the system tray (the shark icon).
 
  <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-shake-dark.gif"><img src="docs/guide/guide-shake.gif" width="600" alt="Shaking the mouse starts the capture"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/en/guide/guide-shake-dark.gif"><img src="docs/en/guide/guide-shake.gif" width="600" alt="Shaking the mouse starts the capture"></picture>
  
 **2. Select what you want to ask about.** A web page, a document, an image, an error message: anything you can see.
 
  <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-select-dark.gif"><img src="docs/guide/guide-select.gif" width="600" alt="Selecting part of the screen"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/en/guide/guide-select-dark.gif"><img src="docs/en/guide/guide-select.gif" width="600" alt="Selecting part of the screen"></picture>
  
 **3. Ask.** Type your question, or pick one of the smart suggestions. The answer streams into a card next to your pointer, and you can keep chatting, add more images, and switch between Gemini, ChatGPT and Claude.
 
  <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-ask-dark.gif"><img src="docs/guide/guide-ask.gif" width="600" alt="Typing a question and receiving the answer in the card"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/en/guide/guide-ask-dark.gif"><img src="docs/en/guide/guide-ask.gif" width="600" alt="Typing a question and receiving the answer in the card"></picture>
  
 **4. Pick up where you left off.** Premium keeps your chats. Press **Continue previous chat** to load the last one and carry on.
 
  <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-continue-dark.gif"><img src="docs/guide/guide-continue.gif" width="600" alt="Continuing the previous chat from the card"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/en/guide/guide-continue-dark.gif"><img src="docs/en/guide/guide-continue.gif" width="600" alt="Continuing the previous chat from the card"></picture>
  
 **Make it yours.** Open **Settings** from the tray icon: language (33), theme, custom pointer and size, hotkey, shake sensitivity, instructions sent to every AI, and more.
 
  <p align="center">
-<img src="docs/guide/settings.png" width="520" alt="The Shaker.IA settings window">
+<img src="docs/en/guide/settings.png" width="520" alt="The Shaker.IA settings window">
  
 You bring your own API key (Gemini, OpenAI or Claude). A step-by-step guide to get one is built into the *AI / API key* tab.
  
