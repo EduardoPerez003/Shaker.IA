@@ -3,7 +3,7 @@
 <h1 align="center">Shaker.IA</h1>
 <p align="center"><b>Shake. Select. Ask.</b><br>Ask any AI about anything on your screen without leaving what you are doing. For Windows 10 and 11.</p>
  
-<p align="center">🇬🇧 English · 🇪🇸 <a href="README.es.md">Español</a></p>
+<p align="center">🇬🇧 English · 🇪🇸 <a href="README.es.md">Español</a> · 🇫🇷 <a href="README.fr.md">Français</a></p>
 
  
 <p align="center"><a href="https://github.com/EduardoPerez003/Shaker.IA/releases/lastest"><b>Download</b></a> · <a href="#how-it-works">How it works</a> · <a href="#base-and-premium">Base &amp; Premium</a> · <a href="#need-help">Help</a></p>

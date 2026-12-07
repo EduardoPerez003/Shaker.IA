@@ -3,7 +3,7 @@
 <h1 align="center">Shaker.IA</h1>
 <p align="center"><b>Agita. Selecciona. Pregunta.</b><br>Pregunta a cualquier IA sobre lo que ves en pantalla sin salir de lo que estás haciendo. Para Windows 10 y 11.</p>
 
-<p align="center">🇬🇧 <a href="README.md">English</a> · 🇪🇸 Español</p>
+<p align="center">🇬🇧 <a href="README.md">English</a> · 🇪🇸 Español · 🇫🇷 <a href="README.fr.md">Français</a></p>
 
 <p align="center"><a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><b>Descargar</b></a> · <a href="#cómo-funciona">Cómo funciona</a> · <a href="#base-y-premium">Base y Premium</a> · <a href="#necesitas-ayuda">Ayuda</a></p>
 
