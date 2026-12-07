@@ -21,8 +21,6 @@ Shaker.IA es una herramienta para Windows que te permite consultar contenido vis
 - [Idiomas](#idiomas)
 - [Privacidad](#privacidad)
 - [Licencias Premium](#licencias-premium)
-- [Versión portable](#versión-portable)
-- [Problemas conocidos y limitaciones](#problemas-conocidos-y-limitaciones)
 - [Soporte y sugerencias](#soporte-y-sugerencias)
 
 ## Características
@@ -116,16 +114,12 @@ Las funciones Premium aparecen identificadas como **PRO** en los ajustes de la e
 
 ## Instalación
 
-1. Instala y abre **Windhawk**.
-2. Entra en **Explore**.
-3. Busca **Shaker.IA**.
-4. Instala Shaker.IA y abre la aplicación.
-5. Agita el ratón o pulsa `Win + Shift + G` para comenzar.
+1. Instala Shaker.IA y abre la aplicación.
+2. Agita el ratón o pulsa `Win + Shift + G` para comenzar.
 
 **[CONFIRMAR QUE ESTA SIGUE SIENDO LA VÍA DE INSTALACIÓN OFICIAL PARA LA VERSIÓN QUE SE PUBLICA EN ESTE REPOSITORIO.]**
 
 - Página de descarga: [AÑADIR ENLACE]
-- Guía de instalación: [AÑADIR ENLACE, SI EXISTE]
 - Versiones de Windows compatibles: [AÑADIR VERSIONES PROBADAS]
 
 ## Configuración de las claves API
@@ -185,46 +179,11 @@ Detalles del sistema de licencias:
 
 **Información comercial:** [AÑADIR PRECIO, MONEDA, DURACIÓN Y CONDICIONES DE COMPRA, SI SE QUIEREN PUBLICAR].
 
-> El generador de licencias y la clave privada son herramientas internas del creador y no deben incluirse en el repositorio público.
-
-## Versión portable
-
-La carpeta `ShakerIA-Portable` contiene el ejecutable, el archivo `portable.txt` y la carpeta `Data`.
-
-Cuando `portable.txt` está presente:
-
-- Los ajustes, la licencia, los chats y las capturas se guardan en `Data`.
-- La aplicación no utiliza la ubicación habitual de datos del usuario.
-- La opción **Iniciar con Windows** no está disponible.
-- La licencia sigue estando sujeta a los equipos para los que se haya emitido.
-
-**[AÑADIR ENLACE DE DESCARGA DE LA VERSIÓN PORTABLE, SI SE DISTRIBUYE PÚBLICAMENTE.]**
-
-## Problemas conocidos y limitaciones
-
-La validación de la licencia se realiza localmente y no utiliza un servidor de activación. Por este motivo, tiene limitaciones:
-
-- La clave no puede contabilizar activaciones por sí misma. En las licencias limitadas a varios equipos, los códigos autorizados se incluyen al generar la clave.
-- Un usuario avanzado que modifique el reloj del sistema, el ejecutable o el identificador de equipo podría eludir algunas comprobaciones.
-- El límite diario de la edición Base se almacena localmente y un usuario avanzado podría borrar ese dato.
-
-Para informar de un error, abre una incidencia en GitHub:
-
-**[AÑADIR ENLACE A ISSUES DEL REPOSITORIO]**
-
-Incluye, cuando sea posible:
-
-- Versión de Shaker.IA.
-- Versión de Windows.
-- Pasos para reproducir el problema.
-- Capturas de pantalla sin información privada.
-
 ## Soporte y sugerencias
 
-- **Licencias y contacto:** [epcz.2008@gmail.com](mailto:epcz.2008@gmail.com)
+- **contacto:** [epcz.2008@gmail.com](mailto:epcz.2008@gmail.com)
 - **Errores y sugerencias:** [AÑADIR ENLACE A ISSUES]
 - **Web del proyecto:** [AÑADIR ENLACE, SI EXISTE]
-- **Comunidad:** [AÑADIR ENLACE, SI EXISTE]
 
 ---
 
