@@ -4,9 +4,9 @@
 
 Shaker.IA es una herramienta para Windows que te permite consultar contenido visible en pantalla sin tener que copiarlo manualmente ni cambiar constantemente de aplicación. Activa el puntero, selecciona un elemento o una zona y formula tu pregunta desde la tarjeta de Shaker.IA.
 
-> **Estado del proyecto:** [INDICAR: estable / beta / en desarrollo]  
-> **Última versión:** [AÑADIR NÚMERO DE VERSIÓN]  
-> **Plataforma:** Windows [AÑADIR VERSIONES COMPATIBLES Y VERIFICADAS]
+> **Estado del proyecto:** Estable  
+> **Última versión:** [1.0]  
+> **Plataforma:** Windows 10/11
 
 ---
 
