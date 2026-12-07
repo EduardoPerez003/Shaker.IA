@@ -5,7 +5,6 @@
  
 <p align="center">🇬🇧 English · 🇪🇸 <a href="README.es.md">Español</a></p>
 
-[![Total downloads](https://img.shields.io/github/downloads/EduardoPerez003/Shaker.IA/total)]
  
 <p align="center"><a href="https://github.com/EduardoPerez003/Shaker.IA/releases/lastest"><b>Download</b></a> · <a href="#how-it-works">How it works</a> · <a href="#base-and-premium">Base &amp; Premium</a> · <a href="#need-help">Help</a></p>
  
