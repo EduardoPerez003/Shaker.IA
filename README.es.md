@@ -70,13 +70,13 @@ Una app, dos ediciones. Sin licencia, Shaker.IA funciona como **Base** (prueba g
 | Iniciar con Windows, carpeta de capturas, ocultar bandeja, empezar en chat | No | Sí |
 | Animación de ondas | Sí | Sí |
 
-**Cómo conseguir una licencia:** abre *Ajustes → Licencia*, copia tu código de equipo, envíalo a [epcz.2008@gmail.com](mailto:epcz.2008@gmail.com) y pega la clave que recibas. Las claves se comprueban en tu equipo, sin internet. Una licencia puede ser permanente o con caducidad, y ligada a uno o varios equipos.
+**Cómo conseguir una licencia:** abre *Ajustes → Licencia*, copia tu código de equipo, envíalo a [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com) y pega la clave que recibas. Las claves se comprueban en tu equipo, sin internet. Una licencia puede ser permanente o con caducidad, y ligada a uno o varios equipos.
 
 **Privada por diseño:** sin cuenta y sin telemetría. Tus capturas y preguntas van solo al proveedor de IA que elijas, con tu propia clave de API.
 
 ## ¿Necesitas ayuda?
 
-- **Dudas, licencias o algo que no funciona:** escribe a [epcz.2008@gmail.com](mailto:epcz.2008@gmail.com).
+- **Dudas, licencias o algo que no funciona:** escribe a [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com)
 - **Errores e ideas en público:** [abre una incidencia](https://github.com/EduardoPerez003/Shaker.IA/issues).
 
 ## Idiomas
@@ -89,6 +89,6 @@ Hecha por **Eduardo Perez** · [GitHub](https://github.com/EduardoPerez003) · [
 
 ## Licencia
 
-Esta es una versión de prueba gratuita; para todas las funciones, contacta con el autor: epcz.2008@gmail.com. No se permite saltarse las restricciones Premium ni redistribuir versiones modificadas que lo hagan.
+Esta es una versión de prueba gratuita; para todas las funciones, contacta con el autor: [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com) No se permite saltarse las restricciones Premium ni redistribuir versiones modificadas que lo hagan.
 
 Basada en el mod de Windhawk «Magic Pointer» (MIT, © Rono). Ver [LICENSE](LICENSE).
