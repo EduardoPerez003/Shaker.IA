@@ -1,8 +1,7 @@
-# Shaker.IA
+<p align="center"><img src="src/ShakerIA_logo.png" width="96" alt="OrbitDrop icon"></p>
 
-**Agita el ratón, selecciona cualquier elemento de la pantalla y pregúntale a Gemini, ChatGPT o Claude.**
-
-Shaker.IA es una herramienta para Windows que te permite consultar contenido visible en pantalla sin tener que copiarlo manualmente ni cambiar constantemente de aplicación. Activa el puntero, selecciona un elemento o una zona y formula tu pregunta desde la tarjeta de Shaker.IA.
+<h1 align="center">Shaker.IA</h1>
+<p align="center"><b>Your files. Your flow.</b><br>Convert, edit and manage files without opening an app. For Windows 10 (19041+) and 11.</p>
 
 
 ---
