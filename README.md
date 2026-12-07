@@ -84,6 +84,6 @@ Made by **Eduardo Perez** · [GitHub](https://github.com/EduardoPerez003) · [Li
  
 ## License
  
-This is a free trial version; for all features, contact the author at epcz.2008@gmail.com. Bypassing the Premium restrictions, or redistributing modified versions that do so, is not permitted.
+This is a free trial version; for all features, contact the author at [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com) Bypassing the Premium restrictions, or redistributing modified versions that do so, is not permitted.
  
 Based on the Windhawk mod "Magic Pointer" (MIT, © Rono). See [LICENSE](LICENSE).
