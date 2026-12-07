@@ -9,15 +9,16 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-hero-dark.gif">
-    <img src="docs/guide/guide-hero.gif" width="600" alt="Agitando el ratón, seleccionando parte de una web y recibiendo la respuesta de la IA">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/guide/es/guide-hero-dark.gif">
+    <img src="docs/guide/es/guide-hero.gif" width="600" alt="Agitando el ratón, seleccionando parte de una web y recibiendo la respuesta de la IA">
   </picture>
 </p>
 
 ## Descarga
 
 <p align="center">
-<a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><img src="docs/download-button.svg" height="52" alt="Download Shaker.IA"></a>
+<a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><img src="docs/download-button-es.svg" height="52" alt="Descargar Shaker.IA"></a>
+</p>
 
 Descarga `ShakerIA.exe` de la última versión y ejecútalo. No hay nada que instalar.
 
@@ -28,27 +29,32 @@ Descarga `ShakerIA.exe` de la última versión y ejecútalo. No hay nada que ins
 **1. Agita el ratón.** Mueve el puntero rápido de lado a lado o pulsa **Win+Shift+G**. El puntero pasa a ser una herramienta de captura. Shaker.IA vive en la bandeja del sistema (el icono del tiburón).
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-shake-dark.gif"><img src="docs/guide/guide-shake.gif" width="600" alt="Agitar el ratón inicia la captura"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/es/guide-shake-dark.gif"><img src="docs/guide/es/guide-shake.gif" width="600" alt="Agitar el ratón inicia la captura"></picture>
+</p>
 
 **2. Selecciona sobre qué quieres preguntar.** Una web, un documento, una imagen, un mensaje de error: cualquier cosa que veas.
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-select-dark.gif"><img src="docs/guide/guide-select.gif" width="600" alt="Seleccionando parte de la pantalla"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/es/guide-select-dark.gif"><img src="docs/guide/es/guide-select.gif" width="600" alt="Seleccionando parte de la pantalla"></picture>
+</p>
 
 **3. Pregunta.** Escribe tu pregunta o elige una de las sugerencias inteligentes. La respuesta aparece en una tarjeta junto al puntero y puedes seguir conversando, añadir más imágenes y cambiar entre Gemini, ChatGPT y Claude.
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-ask-dark.gif"><img src="docs/guide/guide-ask.gif" width="600" alt="Escribiendo una pregunta y recibiendo la respuesta en la tarjeta"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/es/guide-ask-dark.gif"><img src="docs/guide/es/guide-ask.gif" width="600" alt="Escribiendo una pregunta y recibiendo la respuesta en la tarjeta"></picture>
+</p>
 
 **4. Retoma donde lo dejaste.** Premium guarda tus chats. Pulsa **Continuar chat anterior** para cargar el último y seguir.
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-continue-dark.gif"><img src="docs/guide/guide-continue.gif" width="600" alt="Continuando el chat anterior desde la tarjeta"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/es/guide-continue-dark.gif"><img src="docs/guide/es/guide-continue.gif" width="600" alt="Continuando el chat anterior desde la tarjeta"></picture>
+</p>
 
 **Hazla tuya.** Abre **Ajustes** desde el icono de la bandeja: idioma (33), tema, puntero personalizado y tamaño, atajo, sensibilidad, instrucciones que se envían a todas las IAs y más.
 
 <p align="center">
-<img src="docs/guide/settings.png" width="520" alt="La ventana de ajustes de Shaker.IA">
+<img src="docs/guide/es/settings.png" width="520" alt="La ventana de ajustes de Shaker.IA">
+</p>
 
 Usas tu propia clave de API (Gemini, OpenAI o Claude). La pestaña *IA / Clave API* trae una guía paso a paso para conseguirla.
 
