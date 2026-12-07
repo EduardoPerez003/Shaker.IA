@@ -1,4 +1,5 @@
-<p align="center"><img src="src/Shaker.IA_Logo.png" width="250"></p>
+<p align="center"><img src="src/Shaker.IA_Logo_.png" width="96" alt="OrbitDrop icon"></p>
+
 <h1 align="center">Shaker.IA</h1>
 <p align="center"><b>Your files. Your flow.</b><br>Convert, edit and manage files without opening an app. For Windows 10 (19041+) and 11.</p>
 
