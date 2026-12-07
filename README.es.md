@@ -31,18 +31,22 @@ Descarga `ShakerIA.exe` de la última versión y ejecútalo. No hay nada que ins
 
 **2. Selecciona sobre qué quieres preguntar.** Una web, un documento, una imagen, un mensaje de error: cualquier cosa que veas.
 
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-select-dark.gif"><img src="docs/guide/guide-select.gif" width="600" alt="Seleccionando parte de la pantalla"></picture>
 
 **3. Pregunta.** Escribe tu pregunta o elige una de las sugerencias inteligentes. La respuesta aparece en una tarjeta junto al puntero y puedes seguir conversando, añadir más imágenes y cambiar entre Gemini, ChatGPT y Claude.
 
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-ask-dark.gif"><img src="docs/guide/guide-ask.gif" width="600" alt="Escribiendo una pregunta y recibiendo la respuesta en la tarjeta"></picture>
 
 **4. Retoma donde lo dejaste.** Premium guarda tus chats. Pulsa **Continuar chat anterior** para cargar el último y seguir.
 
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-continue-dark.gif"><img src="docs/guide/guide-continue.gif" width="600" alt="Continuando el chat anterior desde la tarjeta"></picture>
 
 **Hazla tuya.** Abre **Ajustes** desde el icono de la bandeja: idioma (33), tema, puntero personalizado y tamaño, atajo, sensibilidad, instrucciones que se envían a todas las IAs y más.
 
+<p align="center">
 <img src="docs/guide/settings.png" width="520" alt="La ventana de ajustes de Shaker.IA">
 
 Usas tu propia clave de API (Gemini, OpenAI o Claude). La pestaña *IA / Clave API* trae una guía paso a paso para conseguirla.
