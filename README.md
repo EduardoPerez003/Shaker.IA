@@ -1,8 +1,6 @@
 <p align="center">
-</picture>
  <img src="docs/logo-256.png" width="96" alt="Shaker.IA icon"></p>
- </picture>
- </p>
+
  
 <h1 align="center">Shaker.IA</h1>
 <p align="center"><b>Shake. Select. Ask.</b><br>Ask any AI about anything on your screen without leaving what you are doing. For Windows 10 and 11.</p>
