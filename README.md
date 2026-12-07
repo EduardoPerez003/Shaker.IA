@@ -5,7 +5,7 @@
  
 <p align="center">🇬🇧 English · 🇪🇸 <a href="README.es.md">Español</a></p>
  
-<p align="center"><a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><b>Download</b></a> · <a href="#how-it-works">How it works</a> · <a href="#base-and-premium">Base &amp; Premium</a> · <a href="#need-help">Help</a></p>
+<p align="center"><a href="https://github.com/EduardoPerez003/Shaker.IA/releases/download/v1.0/ShakerIA.exe"><b>Download</b></a> · <a href="#how-it-works">How it works</a> · <a href="#base-and-premium">Base &amp; Premium</a> · <a href="#need-help">Help</a></p>
  
 <p align="center">
   <picture>
