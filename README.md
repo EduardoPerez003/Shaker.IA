@@ -1,199 +1,89 @@
-<p align="center"><img src="src/Shaker.IA_Logo_.png" width="250" alt="ShakerIA icon"></p>
-
+<p align="center"><img src="docs/logo-256.png" width="96" alt="Shaker.IA icon"></p>
+ 
 <h1 align="center">Shaker.IA</h1>
-<p align="center"><b>Your files. Your flow.</b><br>Convert, edit and manage files without opening an app. For Windows 10 (19041+) and 11.</p>
-
-
----
-
-## Contenido
-
-- [Características](#características)
-- [Cómo funciona](#cómo-funciona)
-- [Asistentes de IA](#asistentes-de-ia)
-- [Ediciones Base y Premium](#ediciones-base-y-premium)
-- [Instalación](#instalación)
-- [Configuración de las claves API](#configuración-de-las-claves-api)
-- [Idiomas](#idiomas)
-- [Privacidad](#privacidad)
-- [Licencias Premium](#licencias-premium)
-- [Soporte y sugerencias](#soporte-y-sugerencias)
-
-## Características
-
-- **Consultas sobre la pantalla:** pregunta sobre imágenes, texto y otros elementos visibles.
-- **Activación rápida:** agita el ratón o utiliza `Win + Shift + G`.
-- **Selección flexible:** haz clic en un elemento resaltado o arrastra para seleccionar un área.
-- **Escritura directa:** empieza a escribir después de activar el puntero, sin necesidad de seleccionar una imagen.
-- **Varios asistentes:** utiliza Gemini, ChatGPT o Claude.
-- **Respuestas en la tarjeta:** con una clave API, recibe respuestas directamente en Shaker.IA y continúa la conversación.
-- **Borrador en el navegador:** prepara un borrador de Gemini con la selección para que puedas revisarlo y enviarlo.
-- **OCR:** reconoce y copia texto mediante Windows OCR.
-- **Traducción:** traduce el texto seleccionado.
-- **Búsqueda visual:** busca imágenes mediante Google Lens.
-- **Sugerencias inteligentes:** puede proponer hasta tres acciones relacionadas con cada selección cuando esta función está activada.
-- **Personalización:** Premium permite ajustar, entre otras opciones, el atajo, la sensibilidad, el cursor y la apariencia.
-
-## Cómo funciona
-
-1. **Activa Shaker.IA.** Agita el ratón o pulsa `Win + Shift + G`.
-2. **Selecciona lo que necesitas.** Haz clic en un elemento resaltado o arrastra para marcar una zona de la pantalla.
-3. **Escribe tu pregunta.** Utiliza la tarjeta de selección o elige una acción disponible.
-4. **Continúa si lo necesitas.** Al utilizar una clave API compatible, puedes recibir la respuesta en la tarjeta y hacer preguntas de seguimiento.
-
-También puedes empezar a escribir inmediatamente después de activar el puntero. La tarjeta se abre junto al cursor sin adjuntar una imagen. Esta opción se controla desde el ajuste **Start typing to ask**.
-
-Pulsa `Esc` o haz clic con el botón derecho para cerrar el puntero.
-
-### Vista previa
-
-**[AÑADIR AQUÍ UNA CAPTURA O GIF REAL DE SHAKER.IA]**
-
-Por ejemplo, puedes guardar una demostración en `assets/preview.gif` y mostrarla así:
-
-```md
-![Shaker.IA en funcionamiento](assets/preview.gif)
-```
-
-## Asistentes de IA
-
-Shaker.IA puede trabajar con los siguientes servicios:
-
-| Servicio | Clave API |
-|---|---|
-| Gemini | [Google AI Studio](https://aistudio.google.com/apikey) |
-| ChatGPT | [OpenAI Platform](https://platform.openai.com/api-keys) |
-| Claude | [Claude Console](https://platform.claude.com/settings/keys) |
-
-Hay dos formas de utilizar estas integraciones:
-
-- **Acciones en el navegador:** Shaker.IA prepara un borrador de Gemini con el contenido seleccionado para que lo revises y lo envíes. Este flujo no requiere introducir una clave API en Shaker.IA.
-- **Respuestas dentro de la aplicación:** introduce una clave API en los ajustes para recibir respuestas directamente en la tarjeta y realizar preguntas de seguimiento.
-
-Cuando se utiliza una clave API, el ajuste **Model** permite elegir entre:
-
-- **Fast:** respuesta rápida; opción predeterminada.
-- **Balanced:** equilibrio entre rapidez y capacidad.
-- **Smartest:** prioriza la capacidad del modelo.
-
-Si el modelo elegido no está disponible, Shaker.IA utiliza una alternativa más rápida.
-
-> La disponibilidad, el precio y las condiciones de uso de las API dependen de cada proveedor. Consulta la documentación del servicio correspondiente.
-
-## Ediciones Base y Premium
-
-Shaker.IA ofrece dos modalidades: **Base**, para probar las funciones esenciales, y **Premium**, que desbloquea límites ampliados y opciones adicionales.
-
-| Función | Base | Premium |
-|---|---|---|
-| Preguntas a la IA | 10 al día; 3 por chat | Sin límite |
-| Activación con ratón / atajo | Atajo `Win + Shift + G` y sensibilidad fijos | Atajo y sensibilidad configurables |
-| Captura de pantalla y consulta | Sí | Sí |
-| Imágenes por pregunta | 1 captura inicial | Hasta 3; se pueden añadir y quitar durante el chat |
-| Pegar (`Ctrl + V`) y arrastrar imágenes | No | Sí |
-| Claves API | Una | Las tres y opción para cambiar de modelo |
-| Nivel de modelo | Rápido | Rápido, Equilibrado y Más inteligente |
-| Instrucciones personalizadas para las IA | No | Sí |
-| Historial de chats | No | Sí |
-| Sugerencias inteligentes | No | Sí |
-| Idioma de la interfaz | Inglés y español | 33 idiomas **[CONFIRMAR CIFRA PARA LA VERSIÓN PUBLICADA]** |
-| Idioma de traducción | El mismo que la interfaz | Cualquiera de los idiomas disponibles |
-| Temas | Sigue el tema de Windows | Automático, claro, oscuro y Super oscuro |
-| Cursor personalizado (`.cur` / `.ani`) y tamaño | No | Sí; tamaño del 50 % al 300 % |
-| Abrir directamente en el chat | No | Sí |
-| Ocultar icono de bandeja y atajo para ajustes | No | Sí |
-| Animación de ondas | Sí | Sí |
-| Carpeta de capturas | No | Sí |
-| Iniciar con Windows | No disponible en Base | Sí; no disponible en modo portable |
-
-Las funciones Premium aparecen identificadas como **PRO** en los ajustes de la edición Base. Al alcanzar el límite de uso, el chat muestra un aviso.
-
-## Instalación
-
-1. Instala Shaker.IA y abre la aplicación.
-2. Agita el ratón o pulsa `Win + Shift + G` para comenzar.
-
-**[CONFIRMAR QUE ESTA SIGUE SIENDO LA VÍA DE INSTALACIÓN OFICIAL PARA LA VERSIÓN QUE SE PUBLICA EN ESTE REPOSITORIO.]**
-
-- Página de descarga: [AÑADIR ENLACE]
-- Versiones de Windows compatibles: [AÑADIR VERSIONES PROBADAS]
-
-## Configuración de las claves API
-
-Para recibir respuestas directamente en la tarjeta de Shaker.IA:
-
-1. Abre los ajustes de Shaker.IA.
-2. Localiza el campo **API key**.
-3. Pega la clave API del proveedor que quieras utilizar.
-4. Selecciona el modelo desde **Model**, si la opción está disponible en tu edición.
-
-La aplicación reconoce el proveedor a partir de la clave introducida. La edición Base permite configurar una clave; Premium permite disponer de las tres y cambiar entre ellas.
-
-**No publiques claves API en este repositorio, capturas de pantalla, incidencias ni mensajes públicos.**
-
-## Idiomas
-
-La interfaz puede seguir el idioma de Windows o utilizar el idioma seleccionado en los ajustes. El idioma elegido se aplica a la tarjeta, sus botones, mensajes y ajustes cuando está disponible.
-
-**[AÑADIR LA LISTA DEFINITIVA DE IDIOMAS DE LA VERSIÓN PUBLICADA.]**
-
-> Nota para el mantenedor: la documentación disponible no coincide en el número total de idiomas (32 en el README de referencia y 33 en el documento de ediciones). Comprueba el dato en la versión que se vaya a publicar y deja una única cifra aquí.
-
-## Privacidad
-
-Shaker.IA combina procesamiento local con servicios externos. Es importante distinguir qué operaciones se ejecutan en el equipo y cuáles envían contenido a terceros.
-
-- **Windows OCR:** el reconocimiento de texto se ejecuta localmente.
-- **Gemini y Google Lens:** las acciones correspondientes envían el contenido seleccionado a los servicios de Google.
-- **Uso de claves API:** las consultas, las preguntas de seguimiento, las sugerencias y la traducción se envían al proveedor al que pertenece la clave: Google, OpenAI o Anthropic.
-- **Sugerencias inteligentes:** si están activadas y se utiliza una clave API, cada selección se envía automáticamente al servicio asociado.
-
-Tenlo en cuenta antes de seleccionar información personal, confidencial o sensible.
-
-Política de privacidad: **[AÑADIR ENLACE A LA POLÍTICA DE PRIVACIDAD, SI EXISTE]**.
-
-## Licencias Premium
-
-Shaker.IA se inicia en modalidad Base. Para activar Premium, introduce una clave válida en **Ajustes > Licencia**.
-
-El proceso de activación es el siguiente:
-
-1. El usuario copia su **código de equipo** desde **Ajustes > Licencia**.
-2. Envía ese código al responsable de Shaker.IA.
-3. El responsable genera una clave de licencia.
-4. El usuario introduce la clave en la aplicación.
-
-Detalles del sistema de licencias:
-
-- Las claves llevan una firma digital ECDSA P-256 que se verifica en el propio equipo, sin conexión a Internet.
-- Una licencia puede estar vinculada a entre 1 y 10 equipos concretos o configurarse para cualquier equipo.
-- La licencia puede ser permanente o tener fecha y hora de caducidad.
-- Si se cambia de ordenador o se reinstala Windows, se puede solicitar una nueva clave.
-- Al caducar una licencia, la aplicación vuelve a la modalidad Base.
-
-**Contacto para licencias:** [epcz.2008@gmail.com](mailto:epcz.2008@gmail.com)
-
-**Información comercial:** [AÑADIR PRECIO, MONEDA, DURACIÓN Y CONDICIONES DE COMPRA, SI SE QUIEREN PUBLICAR].
-
-## Soporte y sugerencias
-
-- **contacto:** [epcz.2008@gmail.com](mailto:epcz.2008@gmail.com)
-- **Errores y sugerencias:** [AÑADIR ENLACE A ISSUES]
-- **Web del proyecto:** [AÑADIR ENLACE, SI EXISTE]
-
----
-
-## Créditos y licencia
-
-**Autor:** [AÑADIR NOMBRE O ALIAS DEL AUTOR]
-
-**Licencia del proyecto:** [AÑADIR LICENCIA Y ARCHIVO `LICENSE`, SI CORRESPONDE].
-
-**Créditos de terceros:** [AÑADIR AQUÍ LAS LIBRERÍAS, RECURSOS O PROYECTOS DE TERCEROS QUE DEBAN RECONOCERSE].
-
----
-
+<p align="center"><b>Shake. Select. Ask.</b><br>Ask any AI about anything on your screen without leaving what you are doing. For Windows 10 and 11.</p>
+ 
+<p align="center">🇬🇧 English · 🇪🇸 <a href="README.es.md">Español</a></p>
+ 
+<p align="center"><a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><b>Download</b></a> · <a href="#how-it-works">How it works</a> · <a href="#base-and-premium">Base &amp; Premium</a> · <a href="#need-help">Help</a></p>
+ 
 <p align="center">
-  <strong>Shaker.IA</strong><br>
-  La inteligencia artificial, directamente desde lo que ves en pantalla.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-hero-dark.gif">
+    <img src="docs/guide/guide-hero.gif" width="600" alt="Shaking the mouse, selecting part of a web page and getting an answer from the AI">
+  </picture>
 </p>
+ 
+## Download
+ 
+<a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><img src="docs/download-button.svg" height="52" alt="Download Shaker.IA"></a>
+ 
+Download `ShakerIA.exe` from the latest release and run it. There is nothing to install.
+ 
+<sub>The app isn't code-signed yet, so if Windows says "Windows protected your PC", click **More info → Run anyway**.</sub>
+ 
+## How it works
+ 
+**1. Shake the mouse.** Move the pointer quickly from side to side, or press **Win+Shift+G**. The pointer turns into a capture tool. Shaker.IA lives in the system tray (the shark icon).
+ 
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-shake-dark.gif"><img src="docs/guide/guide-shake.gif" width="600" alt="Shaking the mouse starts the capture"></picture>
+ 
+**2. Select what you want to ask about.** A web page, a document, an image, an error message: anything you can see.
+ 
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-select-dark.gif"><img src="docs/guide/guide-select.gif" width="600" alt="Selecting part of the screen"></picture>
+ 
+**3. Ask.** Type your question, or pick one of the smart suggestions. The answer streams into a card next to your pointer, and you can keep chatting, add more images, and switch between Gemini, ChatGPT and Claude.
+ 
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-ask-dark.gif"><img src="docs/guide/guide-ask.gif" width="600" alt="Typing a question and receiving the answer in the card"></picture>
+ 
+**4. Pick up where you left off.** Premium keeps your chats. Press **Continue previous chat** to load the last one and carry on.
+ 
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-continue-dark.gif"><img src="docs/guide/guide-continue.gif" width="600" alt="Continuing the previous chat from the card"></picture>
+ 
+**Make it yours.** Open **Settings** from the tray icon: language (33), theme, custom pointer and size, hotkey, shake sensitivity, instructions sent to every AI, and more.
+ 
+<img src="docs/guide/settings.png" width="520" alt="The Shaker.IA settings window">
+ 
+You bring your own API key (Gemini, OpenAI or Claude). A step-by-step guide to get one is built into the *AI / API key* tab.
+ 
+## Base and Premium
+ 
+One app, two editions. Without a license, Shaker.IA runs as **Base** (free trial). A valid key in *Settings → License* unlocks **Premium** instantly.
+ 
+| Feature | Base | Premium |
+|---|---|---|
+| Questions to the AI | 10 per day, 3 per chat | Unlimited |
+| Images per question | 1 (initial capture) | Up to 3; add, paste or drag during the chat |
+| API keys and models | One key, Fast model | All 3 at once, model switching, 3 model tiers |
+| Custom instructions | No | Yes |
+| History and **Continue previous chat** | No | Yes |
+| Smart suggestions | No | Yes |
+| Interface language | English and Spanish | 33 languages |
+| Theme | Follows Windows | Auto, light, dark and Super dark |
+| Custom cursor and pointer size | No | Yes (50–300 %) |
+| Hotkey and shake sensitivity | Fixed | Your choice |
+| Start with Windows, screenshot folder, hide tray icon, start in chat | No | Yes |
+| Ripple animation | Yes | Yes |
+ 
+**Getting a license:** open *Settings → License*, copy your machine code, send it to [epcz.2008@gmail.com](mailto:epcz.2008@gmail.com) and paste the key you receive. Keys are checked on your computer, with no internet connection. A license can be permanent or time-limited, and tied to one or more computers.
+ 
+**Private by design:** no account and no telemetry. Your captures and questions go only to the AI provider you chose, using your own API key.
+ 
+## Need help?
+ 
+- **Questions, licenses, or something not working:** write to [epcz.2008@gmail.com](mailto:epcz.2008@gmail.com).
+- **Bugs and ideas in public:** [open an issue](https://github.com/EduardoPerez003/Shaker.IA/issues).
+ 
+## Languages
+ 
+English, Español, Français, العربية, বাংলা, 简体中文, 繁體中文, Hrvatski, Čeština, Dansk, Nederlands, Suomi, Deutsch, Ελληνικά, עברית, हिन्दी, Magyar, Bahasa Indonesia, Italiano, 日本語, 한국어, Norsk bokmål, فارسی, Polski, Português do Brasil, Română, Русский, Svenska, தமிழ், ไทย, Türkçe, Українська, Tiếng Việt. Arabic, Hebrew and Persian use right-to-left layout.
+ 
+## Author
+ 
+Made by **Eduardo Perez** · [GitHub](https://github.com/EduardoPerez003) · [LinkedIn](https://www.linkedin.com/in/eduardoperezcarrillo/)
+ 
+## License
+ 
+This is a free trial version; for all features, contact the author at epcz.2008@gmail.com. Bypassing the Premium restrictions, or redistributing modified versions that do so, is not permitted.
+ 
+Based on the Windhawk mod "Magic Pointer" (MIT, © Rono). See [LICENSE](LICENSE).
