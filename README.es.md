@@ -26,6 +26,7 @@ Descarga `ShakerIA.exe` de la última versión y ejecútalo. No hay nada que ins
 
 **1. Agita el ratón.** Mueve el puntero rápido de lado a lado o pulsa **Win+Shift+G**. El puntero pasa a ser una herramienta de captura. Shaker.IA vive en la bandeja del sistema (el icono del tiburón).
 
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/guide/guide-shake-dark.gif"><img src="docs/guide/guide-shake.gif" width="600" alt="Agitar el ratón inicia la captura"></picture>
 
 **2. Selecciona sobre qué quieres preguntar.** Una web, un documento, una imagen, un mensaje de error: cualquier cosa que veas.
