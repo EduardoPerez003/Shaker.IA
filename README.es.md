@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/logo-256.png" width="170" alt="Shaker.IA icon"></p>
+<p align="center"><img src="docs/logo.png" width="170" alt="Shaker.IA icon"></p>
 
 <h1 align="center">Shaker.IA</h1>
 <p align="center"><b>Agita. Selecciona. Pregunta.</b><br>Pregunta a cualquier IA sobre lo que ves en pantalla sin salir de lo que estás haciendo. Para Windows 10 y 11.</p>
