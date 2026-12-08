@@ -1,5 +1,5 @@
 <p align="center">
- <img src="docs/logo.png" width="170" alt="Shaker.IA icon"></p>
+ <img src="docs/logo.png" width="120" alt="Shaker.IA icon"></p>
 
  
 <h1 align="center">Shaker.IA</h1>
