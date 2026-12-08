@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/logo-256.png" width="96" alt="Icône Shaker.IA"></p>
+<p align="center"><img src="docs/logo.png" width="170" alt="Icône Shaker.IA"></p>
 
 <h1 align="center">Shaker.IA</h1>
 <p align="center"><b>Secouez. Sélectionnez. Demandez.</b><br>Posez vos questions à n’importe quelle IA sur ce que vous voyez à l’écran, sans quitter ce que vous êtes en train de faire. Pour Windows 10 et 11.</p>
