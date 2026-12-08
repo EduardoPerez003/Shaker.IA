@@ -1,7 +1,164 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shaker.IA</title><meta name="theme-color" content="#07090f"><link rel="icon" href="assets/logo.png">
-<meta http-equiv="refresh" content="3;url=en/">
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#07090f;color:#f2f5fa;font:600 18px system-ui,sans-serif;text-align:center}
-img{width:88px;margin-bottom:18px}nav{display:flex;gap:10px;justify-content:center;margin-top:18px}a{color:#f2f5fa;text-decoration:none;padding:10px 18px;border:1px solid #232b3b;border-radius:99px}a:hover{border-color:#22a7ff}</style></head>
-<body><div><img src="assets/logo.png" alt=""><div>Shaker.IA</div><nav><a href="en/">English</a><a href="es/">Español</a><a href="fr/">Français</a></nav></div>
-<script>(function(){var l="en";try{var s=localStorage.getItem("sia-lang");var n=(navigator.language||"en").slice(0,2);l=s||(["es","fr"].indexOf(n)>-1?n:"en")}catch(e){}location.replace(l+"/"+location.hash)})()</script></body></html>
+<!doctype html>
+<html lang="en" data-t="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shaker.IA: Shake. Select. Ask.</title>
+<meta name="description" content="Shake the mouse, select what you see and ask Gemini, ChatGPT or Claude without leaving what you are doing. For Windows 10 and 11. Try the app right here.">
+<meta name="theme-color" content="#07090f"><link rel="icon" href="assets/logo.png">
+<link rel="canonical" href="https://eduardoperez003.github.io/Shaker.IA/">
+<meta property="og:type" content="website"><meta property="og:title" content="Shaker.IA: Shake. Select. Ask."><meta property="og:description" content="Ask any AI about anything on your screen. Try the app right in the page.">
+<meta property="og:image" content="https://eduardoperez003.github.io/Shaker.IA/media/en/poster.png"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem("sia-theme")||"auto";document.documentElement.dataset.t=t==="auto"?(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap">
+<link rel="stylesheet" href="assets/app.css">
+</head><body>
+<nav class="top"><div class="wrap">
+ <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="34" height="34">Shaker.IA</a>
+ <div class="links"><a href="#how" data-i="nav_how">How it works</a><a href="#film" data-i="nav_film">Film</a><a href="#features" data-i="nav_feat">Features</a><a href="#plans" data-i="nav_plans">Plans</a><a href="#faq" data-i="nav_faq">FAQ</a></div>
+ <div class="pick" id="themePick" style="margin-inline-start:auto"><button class="pk" aria-haspopup="listbox" aria-expanded="false" id="themeBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 000 18z" fill="currentColor"/></svg><span class="lbl" id="themeName">Dark</span></button><div class="menu" role="listbox"></div></div>
+ <div class="pick" id="langPick"><button class="pk" aria-haspopup="listbox" aria-expanded="false" id="langBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.400 5.800 12 3z"/></svg><span class="lbl" id="langName">English</span></button><div class="menu" role="listbox"></div></div>
+ <a class="btn primary" href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg><span data-i="dl">Download</span></a>
+</div></nav>
+
+<main id="top">
+<header class="hero"><div class="rings" aria-hidden="true"><i></i><i></i><i></i></div><div class="wrap">
+ <h1><span class="dot" data-i="w1">Shake</span> <span class="dot" data-i="w2">Select</span> <span class="dot" data-i="w3">Ask</span></h1>
+ <p class="lead" data-i="lead">Ask any AI about anything on your screen, without leaving what you are doing.</p>
+ <div class="cta"><a class="btn primary" href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg><span data-i="dl_long">Download for Windows</span></a><a class="btn" href="#film"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 001.5.86l12-7.5a1 1 0 000-1.72l-12-7.5A1 1 0 007 4.5z"/></svg><span data-i="watch">Watch the film</span></a></div>
+ <p class="note" data-i="note">Windows 10 and 11. Nothing to install. Bring your own API key.</p>
+
+ <div class="stage" id="stage">
+  <div class="stage-bar"><span class="stp on" data-k="1"><b>1</b><span data-i="w1">Shake</span></span><span class="stp" data-k="2"><b>2</b><span data-i="w2">Select</span></span><span class="stp" data-k="3"><b>3</b><span data-i="w3">Ask</span></span><button class="keychip" id="hk" type="button">Win+Shift+G</button></div>
+  <div class="desk" id="desk" data-s="0">
+   <div class="win"><div class="tb"><i></i><i></i><i></i><u></u></div><div class="pg">
+     <div class="sk t"></div><div class="sk" style="width:82%"></div><div class="sk" style="width:58%"></div>
+     <div class="err"><b>Uncaught TypeError: Cannot read properties of undefined (reading 'map')</b><span>at renderList (app.js:42:18)</span><span>at Dashboard (Dashboard.jsx:17:9)</span></div>
+     <div class="sk" style="width:76%"></div><div class="sk" style="width:90%"></div><div class="sk" style="width:44%"></div>
+   </div></div>
+   <div class="dim"></div><div class="sel"></div><div class="dim-tag"></div>
+   <div class="hint"></div>
+   <div class="toast" id="toast"></div>
+   <div class="card" role="dialog" aria-label="Shaker.IA">
+    <div class="c-head"><div class="thumb"><i></i><i></i><i></i></div><span class="sp"></span>
+     <button class="ic hist" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></button>
+     <button class="model" type="button">Gemini</button>
+     <button class="ic x" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="c-body" aria-live="polite"></div>
+    <form class="c-input"><input type="text" autocomplete="off" enterkeyhint="send"><button aria-label="Send"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.4 20.4l17.5-7.5a1 1 0 000-1.8L3.4 3.6a1 1 0 00-1.4 1.1L3 10l11 2-11 2-1 5.3a1 1 0 001.4 1.1z"/></svg></button></form>
+   </div>
+   <div class="tbar">
+    <div class="l"><button class="ti" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#3b9eff"><path d="M3 4.500l8-1.100v8H3zm9 -1.300 9-1.200v9.400h-9zM3 12.600h8v8L3 19.500zm9 0h9v9.400l-9-1.200z"/></svg></button></div>
+    <div class="r"><button class="ti shark" id="trayBtn" type="button" aria-label="Shaker.IA"><img src="assets/logo.png" alt=""></button>
+     <span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 9a15 15 0 0120 0M5 12.500a10 10 0 0114 0M8.500 16a5 5 0 017 0"/></svg></span>
+     <span class="clk" id="clk">9:41</span></div>
+   </div>
+   <div class="tmenu" id="tmenu"><button type="button" data-act="settings" data-i="MENU_SETTINGS">Settings…</button><button type="button" data-act="exit" data-i="MENU_EXIT">Exit</button></div>
+   <div class="cursor" aria-hidden="true"><svg width="22" height="28" viewBox="0 0 22 28"><path d="M1.500 1.500v21l5.400-5 4 9 3.300-1.500-4-8.700H18z" fill="#fff" stroke="#0b0d12" stroke-width="1.600" stroke-linejoin="round"/></svg><img src="assets/logo.png" alt=""><div class="rg"><i></i><i></i><i></i></div></div>
+   <button class="btn demo-btn" id="play" type="button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.500v15a1 1 0 001.500.86l12-7.500a1 1 0 000-1.720l-12-7.500A1 1 0 007 4.500z"/></svg><span data-i="play">Play demo</span></button>
+  </div>
+  <p class="stage-note"><span data-i="demo_note">Live demo with a sample answer. The real app works on your own screen.</span> <span class="sub" data-i="tray_tip">Click the shark in the tray to open Settings</span></p>
+ </div>
+</div></header>
+
+<section id="how"><div class="wrap">
+ <div class="sec-h rv"><h2 data-i="how_h">Four moves. No windows to open.</h2></div>
+ <div class="hows">
+  <div class="hw rv"><b>01</b><h3 data-i="st1_t">Shake the mouse</h3><p data-i="st1_d" data-kbd>Move the pointer quickly from side to side, or press Win+Shift+G.</p></div>
+  <div class="hw rv"><b>02</b><h3 data-i="st2_t">Select what you want to ask about</h3><p data-i="st2_d">A web page, a document, an image, an error. Anything you can see.</p></div>
+  <div class="hw rv"><b>03</b><h3 data-i="st3_t">Ask</h3><p data-i="st3_d">Type a question or pick a suggestion. The answer streams into a card next to your pointer.</p></div>
+  <div class="hw rv"><b>04</b><h3 data-i="st4_t">Pick up where you left off</h3><p data-i="st4_d">Premium keeps your chats. Continue the last one with a single click.</p></div>
+ </div>
+ <div style="margin-top:28px"><button class="btn primary" id="tryAgain" type="button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.500v15a1 1 0 001.500.86l12-7.500a1 1 0 000-1.720l-12-7.500A1 1 0 007 4.500z"/></svg><span data-i="play">Play demo</span></button></div>
+</div></section>
+
+<section id="film"><div class="wrap">
+ <div class="sec-h rv"><h2 data-i="film_h">See it in motion.</h2><p data-i="film_p">Forty-five seconds, with sound.</p></div>
+ <div class="film rv"><video src="media/en/ShakerIA-promo.mp4" poster="media/en/poster.png" playsinline preload="metadata"></video>
+  <button class="big" type="button"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.500v15a1 1 0 001.500.86l12-7.500a1 1 0 000-1.720l-12-7.500A1 1 0 007 4.500z"/></svg><span data-i="film_play">Play with sound</span></span></button></div>
+</div></section>
+
+<section id="features"><div class="wrap">
+ <div class="sec-h rv"><h2 data-i="feat_h">Small app. Everything you reach for.</h2></div>
+ <div class="bento">
+  <div class="tile w3 rv"><div class="demo-slot"><div style="display:grid;gap:14px;width:100%"><div class="seg" role="tablist" id="mtabs"></div><div class="mini-q" id="mq"><b></b><span></span></div></div></div><h3 data-i="f1_t">Three AIs, one pointer</h3><p data-i="f1_d">Gemini, ChatGPT and Claude. Switch with one click.</p></div>
+  <div class="tile w3 rv"><div class="demo-slot"><div class="marq-w" id="marq"></div></div><h3 data-i="f2_t">33 languages</h3><p data-i="f2_d">Even this page speaks yours. Try the language menu.</p></div>
+  <div class="tile w3 rv"><div class="demo-slot"><div style="display:grid;gap:14px;width:100%"><div class="seg" id="thseg" style="flex-wrap:wrap"></div><div class="th" id="th"><b>Shaker.IA</b><i></i><i></i></div></div></div><h3 data-i="f3_t">Your theme</h3><p data-i="f3_d">Auto, light, dark and Super dark, just like the app.</p></div>
+  <div class="tile w3 rv"><div class="demo-slot"><div class="priv"><span class="n">PC</span><span class="ln"></span><span class="n">AI</span></div></div><h3 data-i="f4_t">Private by design</h3><p data-i="f4_d">No account, no telemetry. Captures go only to the AI you chose, with your own key.</p></div>
+  <div class="tile w3 rv"><div class="demo-slot"><div style="display:grid;gap:14px;justify-items:center"><div class="keys"><div class="kc" data-k="meta">Win</div><span class="plus">+</span><div class="kc" data-k="shift">Shift</div><span class="plus">+</span><div class="kc" data-k="g">G</div></div><div class="keys-ok">✓</div></div></div><h3 data-i="HOTKEY">Hotkey</h3></div>
+  <div class="tile w3 rv"><div class="demo-slot"><div class="ptr"><div class="ptr-view"><img id="pimg" src="assets/logo.png" alt=""></div><input id="psz" type="range" min="50" max="300" step="10" value="180"><output id="pout"></output></div></div><h3 data-i="POINTER_SIZE">Pointer size</h3></div>
+ </div>
+</div></section>
+
+<section id="plans"><div class="wrap">
+ <div class="sec-h rv"><h2 data-i="plans_h">Free to try. Premium when you need more.</h2></div>
+ <div class="seg seg-plan"><button data-v="base" aria-pressed="false" data-i="base">Base</button><button data-v="premium" aria-pressed="true" data-i="prem">Premium</button></div>
+ <div class="plans rv" data-v="premium"><table><thead><tr><th></th><th class="b" data-i="base">Base</th><th class="p" data-i="prem">Premium</th></tr></thead><tbody>
+  <tr><td data-i="r_q">Questions</td><td class="b" data-i="r_q_b">10 per day</td><td class="p yes" data-i="r_q_p">Unlimited</td></tr>
+  <tr><td data-i="r_i">Images</td><td class="b" data-i="r_i_b">1</td><td class="p yes" data-i="r_i_p">Up to 3</td></tr>
+  <tr><td data-i="r_k">AI providers</td><td class="b" data-i="r_k_b">1 key</td><td class="p yes" data-i="r_k_p">All 3</td></tr>
+  <tr><td data-i="INSTRUCTIONS">Instructions</td><td class="b"><span class="no">—</span></td><td class="p yes">✓</td></tr>
+  <tr><td data-i="TAB_HISTORY">History</td><td class="b"><span class="no">—</span></td><td class="p yes">✓</td></tr>
+  <tr><td data-i="SUGG">Suggestions</td><td class="b"><span class="no">—</span></td><td class="p yes">✓</td></tr>
+  <tr><td data-i="LANGUAGE">Language</td><td class="b">2</td><td class="p yes">33</td></tr>
+  <tr><td data-i="THEME">Theme</td><td class="b" data-i="THEME_AUTO">Auto</td><td class="p yes">4</td></tr>
+  <tr><td data-i="POINTER_SIZE">Pointer size</td><td class="b"><span class="no">—</span></td><td class="p yes">50–300 %</td></tr>
+  <tr><td data-i="HOTKEY">Hotkey</td><td class="b"><span class="no">—</span></td><td class="p yes">✓</td></tr>
+  <tr><td data-i="AUTOSTART">Start with Windows</td><td class="b"><span class="no">—</span></td><td class="p yes">✓</td></tr>
+ </tbody></table></div>
+ <h3 style="margin-top:56px;font-size:1.6rem" data-i="lic_h">Getting Premium</h3>
+ <div class="lic"><div class="rv"><p data-i="lic1" style="margin:0;color:var(--text)">Copy your machine code from Settings, License.</p></div><div class="rv"><p data-i="lic2" style="margin:0;color:var(--text)">Send it to the author by email.</p></div><div class="rv"><p data-i="lic3" style="margin:0;color:var(--text)">Paste the key you receive. It works offline.</p></div></div>
+ <div class="lic-cta"><a class="btn primary" href="https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-i="lic_cta">Request a license</span></a><span class="sub" data-i="lic_p">Permanent or time-limited, for one or more computers.</span></div>
+</div></section>
+
+<section id="faq"><div class="wrap"><div class="sec-h rv"><h2 data-i="faq_h">Questions</h2></div><div class="faq rv">
+ <details><summary data-i="q1">Windows says “Windows protected your PC”.</summary><p data-i="a1">The app is not code-signed yet. Click More info, then Run anyway.</p></details>
+ <details><summary data-i="q2">Do I need an account?</summary><p data-i="a2">No. You bring your own API key from Gemini, OpenAI or Claude.</p></details>
+</div></div></section>
+
+<section class="final"><div class="wrap rv">
+ <img src="assets/logo.png" alt="" width="96" height="96">
+ <h2><span class="dot" data-i="w1">Shake</span> <span class="dot" data-i="w2">Select</span> <span class="dot" data-i="w3">Ask</span></h2><p class="sub" style="margin-top:18px" data-i="final_p">Download ShakerIA.exe and run it. That is the whole install.</p>
+ <div class="cta"><a class="btn primary" href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg><span data-i="dl_long">Download for Windows</span></a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="row"><b style="color:var(--text)">Shaker.IA</b><span><span data-i="by">Made by</span> Eduardo Perez</span><a href="https://github.com/EduardoPerez003/Shaker.IA">GitHub</a><a href="https://www.linkedin.com/in/eduardoperezcarrillo/">LinkedIn</a><a href="https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com" target="_blank" rel="noopener">epcz.2008@gmail.com</a></div>
+<p>Free trial version. Based on the Windhawk mod “Magic Pointer” (MIT, © Rono).</p></div></footer>
+
+<div class="sw-back" id="swBack"><div class="sw" role="dialog" aria-modal="true" aria-labelledby="swT">
+ <div class="sw-tb"><img src="assets/logo.png" alt=""><span id="swT">Shaker.IA</span><button class="sw-x" type="button" aria-label="Close">×</button></div>
+ <div class="sw-tabs" role="tablist"><button role="tab" data-p="g" aria-selected="true" data-i="TAB_GENERAL">General</button><button role="tab" data-p="a" aria-selected="false" data-i="TAB_AI">AI / API key</button><button role="tab" data-p="h" aria-selected="false" data-i="TAB_HISTORY">History</button><button role="tab" data-p="l" aria-selected="false" data-i="LICENSE">License</button></div>
+ <div class="sw-body">
+  <div class="sw-p on" data-p="g">
+   <div class="sw-r"><label for="sLang" data-i="LANGUAGE">Language</label><select id="sLang"></select></div>
+   <div class="sw-r"><label for="sTheme" data-i="THEME">Theme</label><select id="sTheme"></select></div>
+   <div class="sw-h" data-i="SEC_ACTIVATION">Activation</div>
+   <label class="ck"><input type="checkbox" id="sShake" checked><span data-i="SHAKE">Summon by shaking the mouse</span></label>
+   <div class="sw-r"><label for="sSens" data-i="SENS">Shake sensitivity</label><div class="rg"><input type="range" id="sSens" min="1" max="10" value="5"><output id="oSens">5</output></div></div>
+   <div class="sw-r"><label data-i="HOTKEY">Keyboard shortcut</label><input type="text" value="Win+Shift+G" readonly></div>
+   <div class="sw-r"><label for="sStart" data-i="START_MODE">Start with</label><select id="sStart"><option value="capture" data-i="START_CAPTURE">Screen capture</option><option value="chat" data-i="START_CHAT">Chat</option></select></div>
+   <div class="sw-h" data-i="SEC_LOOK">Appearance and system</div>
+   <div class="sw-r"><label for="sSize" data-i="POINTER_SIZE">Pointer size (%)</label><div class="rg"><input type="range" id="sSize" min="50" max="300" step="10" value="180"><output id="oSize">180 %</output></div></div>
+   <label class="ck"><input type="checkbox" id="sRip" checked><span data-i="RIPPLE">Ripple animation</span></label>
+   <label class="ck"><input type="checkbox" id="sAuto"><span data-i="AUTOSTART">Start with Windows</span></label>
+  </div>
+  <div class="sw-p" data-p="a">
+   <div class="sw-r"><label for="sKey" data-i="APIKEY">API key</label><input type="password" id="sKey" placeholder="AIza… / sk-… / sk-ant-…" autocomplete="off"></div>
+   <label class="ck"><input type="checkbox" id="sShow"><span data-i="SHOWKEY">Show key</span></label>
+   <div class="sw-r"><label for="sModel" data-i="MODEL">Model</label><select id="sModel"><option data-i="MODEL_FAST">Fast</option><option data-i="MODEL_BAL">Balanced</option><option data-i="MODEL_SMART">Smartest</option></select></div>
+   <label class="ck"><input type="checkbox" checked><span data-i="SUGG">Smart suggestions</span></label>
+   <div class="sw-r"><label for="sIns" data-i="INSTRUCTIONS">Custom instructions</label><textarea id="sIns"></textarea></div>
+  </div>
+  <div class="sw-p" data-p="h"><div id="hList" style="display:grid;gap:10px"></div></div>
+  <div class="sw-p" data-p="l">
+   <div class="sw-r"><span class="l" data-i="LICENSE">License</span><span><span class="lic-st">Base</span></span></div>
+   <div class="sw-r"><span class="l">ID</span><div class="mc"><input type="text" id="mcode" readonly><button class="cp" type="button" id="mcp">Copy</button></div></div>
+   <p class="sw-note" data-i="lic_p">Permanent or time-limited, for one or more computers.</p>
+   <a class="btn primary" style="justify-self:start" href="https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com" target="_blank" rel="noopener" data-i="lic_cta">Request a license</a>
+  </div>
+  <p class="sw-note" data-i="demo_only">Demo only: nothing here is saved or sent.</p>
+ </div>
+ <div class="sw-foot"><span data-i="AUTHOR">Author</span>: Eduardo Perez <a href="https://github.com/EduardoPerez003">GitHub</a><a href="https://www.linkedin.com/in/eduardoperezcarrillo/">LinkedIn</a><span class="sp"></span><button class="btn primary" type="button" id="swSave" data-i="SAVE">Save</button><button class="btn" type="button" id="swCancel" data-i="CANCEL">Cancel</button></div>
+</div></div>
+<script src="assets/langs.js"></script><script src="i18n/en.js"></script>
+<script src="assets/app.js"></script>
+</body></html>
