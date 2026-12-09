@@ -19,7 +19,7 @@
 <p align="center">
 <a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><img src="docs/es/download-button.svg" height="52" alt="Descargar Shaker.IA"></a>
 <br><br>
-<a href="https://mail.google.com/mail/u/0/?fs=1&amp;to=epcz.2008@gmail.com&amp;su=Adquirir+licencia+Shaker.IA&amp;body=Hola,+soy+%5BNombre%5D,+estoy+interesado+en+comprar+una+licencia+de+Shaker.IA.%0A%0AEste+es+mi+c%C3%B3digo+de+equipo:+%5BCodigo+de+equipo+de+la+app%5D%0A%0A%C2%A1Gracias!&amp;tf=cm"><img src="docs/es/buy-button.svg" height="52" alt="Adquirir licencia"></a>
+<a href="https://mail.google.com/mail/u/0/?fs=1&amp;to=epcz.2008@gmail.com&amp;su=Adquirir+licencia+Shaker.IA&amp;body=Hola,+soy+%5BNombre%5D,+estoy+interesado+en+comprar+una+licencia+de+Shaker.IA.%0A%0AEste+es+mi+c%C3%B3digo+de+equipo:+%5BCodigo+de+equipo+de+la+app%5D%0A%0A%C2%A1Gracias!&amp;tf=cm"><img src="docs/es/acquire-button.svg" height="52" alt="Adquirir licencia"></a>
 </p>
 
 Descarga `ShakerIA.exe` de la última versión y ejecútalo. No hay nada que instalar.
