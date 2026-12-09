@@ -74,7 +74,7 @@ One app, two editions. Without a license, Shaker.IA runs as **Base** (free trial
 | Start with Windows, screenshot folder, hide tray icon, start in chat | No | Yes |
 | Ripple animation | Yes | Yes |
  
-**Getting a license:** open *Settings → License*, copy your machine code, send it to [epcz.2008@gmail.com](https://mail.google.com/mail/u/0/?fs=1&to=epcz.2008@gmail.com&su=Adquirir+licencia+Shaker.IA&body=Hola,+soy+%5BNombre%5D,+estoy+interesado+en+comprar+una+licencia+de+Shaker.IA.%0A%0AEste+es+mi+c%C3%B3digo+de+equipo:+%5BCodigo+de+equipo+de+la+app%5D%0A%0A%C2%A1Gracias!&tf=cm) and paste the key you receive. Keys are checked on your computer, with no internet connection. A license can be permanent or time-limited, and tied to one or more computers.
+**Getting a license:** open *Settings → License*, copy your machine code, send it to [epcz.2008@gmail.com](https://mail.google.com/mail/u/0/?fs=1&to=epcz.2008@gmail.com&su=Purchase+Shaker.IA+License&body=Hello,+my+name+is+%5BName%5D,+and+I+am+interested+in+purchasing+a+Shaker.IA+license.%0A%0AHere+is+my+device+code:+%5BApp+device+code%5D%0A%0AThank+you!&tf=cm) and paste the key you receive. Keys are checked on your computer, with no internet connection. A license can be permanent or time-limited, and tied to one or more computers.
  
 **Private by design:** no account and no telemetry. Your captures and questions go only to the AI provider you chose, using your own API key.
  
@@ -93,6 +93,6 @@ Made by **Eduardo Perez** · [GitHub](https://github.com/EduardoPerez003) · [Li
  
 ## License
  
-This is a free trial version; for all features, contact the author at [epcz.2008@gmail.com](https://mail.google.com/mail/u/0/?fs=1&to=epcz.2008@gmail.com&su=Adquirir+licencia+Shaker.IA&body=Hola,+soy+%5BNombre%5D,+estoy+interesado+en+comprar+una+licencia+de+Shaker.IA.%0A%0AEste+es+mi+c%C3%B3digo+de+equipo:+%5BCodigo+de+equipo+de+la+app%5D%0A%0A%C2%A1Gracias!&tf=cm) Bypassing the Premium restrictions, or redistributing modified versions that do so, is not permitted.
+This is a free trial version; for all features, contact the author at [epcz.2008@gmail.com](https://mail.google.com/mail/u/0/?fs=1&to=epcz.2008@gmail.com&su=Purchase+Shaker.IA+License&body=Hello,+my+name+is+%5BName%5D,+and+I+am+interested+in+purchasing+a+Shaker.IA+license.%0A%0AHere+is+my+device+code:+%5BApp+device+code%5D%0A%0AThank+you!&tf=cm) Bypassing the Premium restrictions, or redistributing modified versions that do so, is not permitted.
  
 Based on the Windhawk mod "Magic Pointer" (MIT, © Rono). See [LICENSE](LICENSE).
