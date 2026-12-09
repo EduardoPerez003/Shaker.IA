@@ -93,6 +93,6 @@ Made by **Eduardo Perez** · [GitHub](https://github.com/EduardoPerez003) · [Li
  
 ## License
  
-This is a free trial version; for all features, contact the author at [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com) Bypassing the Premium restrictions, or redistributing modified versions that do so, is not permitted.
+This is a free trial version; for all features, contact the author at [epcz.2008@gmail.com](https://mail.google.com/mail/u/0/?fs=1&to=epcz.2008@gmail.com&su=Adquirir+licencia+Shaker.IA&body=Hola,+soy+%5BNombre%5D,+estoy+interesado+en+comprar+una+licencia+de+Shaker.IA.%0A%0AEste+es+mi+c%C3%B3digo+de+equipo:+%5BCodigo+de+equipo+de+la+app%5D%0A%0A%C2%A1Gracias!&tf=cm) Bypassing the Premium restrictions, or redistributing modified versions that do so, is not permitted.
  
 Based on the Windhawk mod "Magic Pointer" (MIT, © Rono). See [LICENSE](LICENSE).
