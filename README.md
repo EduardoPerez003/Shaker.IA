@@ -74,13 +74,13 @@ One app, two editions. Without a license, Shaker.IA runs as **Base** (free trial
 | Start with Windows, screenshot folder, hide tray icon, start in chat | No | Yes |
 | Ripple animation | Yes | Yes |
  
-**Getting a license:** open *Settings → License*, copy your machine code, send it to [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com) and paste the key you receive. Keys are checked on your computer, with no internet connection. A license can be permanent or time-limited, and tied to one or more computers.
+**Getting a license:** open *Settings → License*, copy your machine code, send it to [epcz.2008@gmail.com](https://mail.google.com/mail/u/0/?fs=1&to=epcz.2008@gmail.com&su=Adquirir+licencia+Shaker.IA&body=Hola,+soy+%5BNombre%5D,+estoy+interesado+en+comprar+una+licencia+de+Shaker.IA.%0A%0AEste+es+mi+c%C3%B3digo+de+equipo:+%5BCodigo+de+equipo+de+la+app%5D%0A%0A%C2%A1Gracias!&tf=cm) and paste the key you receive. Keys are checked on your computer, with no internet connection. A license can be permanent or time-limited, and tied to one or more computers.
  
 **Private by design:** no account and no telemetry. Your captures and questions go only to the AI provider you chose, using your own API key.
  
 ## Need help?
  
-- **Questions, licenses, or something not working:** write to [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com).
+- **Questions or something not working:** write to [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com).
 - **Bugs and ideas in public:** [open an issue](https://github.com/EduardoPerez003/Shaker.IA/issues).
  
 ## Languages
