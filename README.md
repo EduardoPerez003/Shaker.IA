@@ -8,7 +8,7 @@
 <p align="center">🇬🇧 English · 🇪🇸 <a href="README.es.md">Español</a> · 🇫🇷 <a href="README.fr.md">Français</a></p>
 
  
-<p align="center"><a href="https://github.com/EduardoPerez003/Shaker.IA/releases/lastest"><b>Download</b></a> · <a href="#how-it-works">How it works</a> · <a href="#base-and-premium">Base &amp; Premium</a> · <a href="#need-help">Help</a></p>
+<p align="center"><a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><b>Download</b></a> · <a href="#how-it-works">How it works</a> · <a href="#base-and-premium">Base &amp; Premium</a> · <a href="#need-help">Help</a></p>
  
 <p align="center">
   <picture>
@@ -21,6 +21,7 @@
 
  <p align="center">
 <a href="https://github.com/EduardoPerez003/Shaker.IA/releases/latest"><img src="docs/en/download-button.svg" height="52" alt="Download Shaker.IA"></a>
+<a href="https://mail.google.com/mail/u/0/?fs=1&amp;to=epcz.2008@gmail.com&amp;su=Purchase+Shaker.IA+License&amp;body=Hello,+my+name+is+%5BName%5D,+and+I+am+interested+in+purchasing+a+Shaker.IA+license.%0A%0AHere+is+my+device+code:+%5BApp+device+code%5D%0A%0AThank+you!&amp;tf=cm"><img src="docs/en/buy-button.svg" height="52" alt="Acquire license"></a>
  
 Download `ShakerIA.exe` from the latest release and run it. There is nothing to install.
  
