@@ -77,13 +77,13 @@ Une seule application, deux éditions. Sans licence, Shaker.IA fonctionne en **B
 | Démarrer avec Windows, dossier des captures, masquer l’icône, démarrer dans le chat | Non | Oui |
 | Animation d’ondulation | Oui | Oui |
 
-**Obtenir une licence :** ouvrez *Paramètres → Licence*, copiez le code de votre ordinateur, envoyez-le à [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com) et collez la clé reçue. Les clés sont vérifiées sur votre ordinateur, sans internet. Une licence peut être permanente ou limitée dans le temps, et liée à un ou plusieurs ordinateurs.
+**Obtenir une licence :** ouvrez *Paramètres → Licence*, copiez le code de votre ordinateur, envoyez-le à [epcz.2008@gmail.com](https://mail.google.com/mail/u/0/?fs=1&to=epcz.2008@gmail.com&su=Acheter+une+licence+Shaker.IA&body=Bonjour,+je+m%E2%80%99appelle+%5BNom%5D+et+je+souhaite+acheter+une+licence+Shaker.IA.%0A%0AVoici+mon+code+d%E2%80%99appareil+:+%5BCode+d%E2%80%99appareil+de+l%E2%80%99application%5D%0A%0AMerci+!&&tf=cm) et collez la clé reçue. Les clés sont vérifiées sur votre ordinateur, sans internet. Une licence peut être permanente ou limitée dans le temps, et liée à un ou plusieurs ordinateurs.
 
 **Privée par conception :** pas de compte, pas de télémétrie. Vos captures et vos questions vont uniquement au fournisseur d’IA que vous choisissez, avec votre propre clé API.
 
 ## Besoin d’aide ?
 
-- **Questions, licences ou un problème :** écrivez à [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com)
+- **Questions ou un problème :** écrivez à [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com)
 - **Bugs et idées en public :** [ouvrez une issue](https://github.com/EduardoPerez003/Shaker.IA/issues).
 
 ## Langues
@@ -96,6 +96,6 @@ Créé par **Eduardo Perez** · [GitHub](https://github.com/EduardoPerez003) · 
 
 ## Licence
 
-Ceci est une version d’essai gratuite ; pour toutes les fonctions, contactez l’auteur : [epcz.2008@gmail.com](https://mail.google.com/mail/?view=cm&to=epcz.2008%40gmail.com). Il est interdit de contourner les restrictions Premium ou de redistribuer des versions modifiées qui le font.
+Ceci est une version d’essai gratuite ; pour toutes les fonctions, contactez l’auteur : [epcz.2008@gmail.com](https://mail.google.com/mail/u/0/?fs=1&to=epcz.2008@gmail.com&su=Acheter+une+licence+Shaker.IA&body=Bonjour,+je+m%E2%80%99appelle+%5BNom%5D+et+je+souhaite+acheter+une+licence+Shaker.IA.%0A%0AVoici+mon+code+d%E2%80%99appareil+:+%5BCode+d%E2%80%99appareil+de+l%E2%80%99application%5D%0A%0AMerci+!&&tf=cm). Il est interdit de contourner les restrictions Premium ou de redistribuer des versions modifiées qui le font.
 
 Basée sur le mod Windhawk « Magic Pointer » (MIT, © Rono). Voir [LICENSE](LICENSE).
